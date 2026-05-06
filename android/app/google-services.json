@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "882624785038",
+    "project_id": "caborbit-1c287",
+    "storage_bucket": "caborbit-1c287.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:882624785038:android:7454131ef418953b2c37df",
+        "android_client_info": {
+          "package_name": "com.orbitcabcustomer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBEkRCRZZVqK2lW0zgqyJlI87OuwhgbqZA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:882624785038:android:e28bc84a80ff0e122c37df",
+        "android_client_info": {
+          "package_name": "com.orbitcabdriver"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBEkRCRZZVqK2lW0zgqyJlI87OuwhgbqZA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

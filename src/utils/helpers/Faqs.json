@@ -1,0 +1,22 @@
+[
+  {
+    "title": "What type of photos should I upload?",
+    "desc": "We recommend 3-5 selfies, 4-5 close-ups and 5 chest-up solo shots. Variety is key: facial expressions, locations, backgrounds and perspectives should all be different. Look into the camera. High quality photos work best; minimal makeup is advised as it may be exaggerated in the photos. No nudes, swimwear/underwear is OK."
+  },
+  {
+    "title": "Why do some of my AI avatars don’t look like me?",
+    "desc": "Try uploading more diverse photos in different environments, with different facial expressions in different styles. Better results are achieved if you upload face close-ups (selfies and solo shots).Try uploading more diverse photos in different environments, with different facial expressions in different styles."
+  },
+  {
+    "title": "What file formats of photos do you accept?",
+    "desc": "We support JPG, PNG, HEIC, JFIF, TIFF and RAW. We don't support AVIF or GIF!"
+  },
+  {
+    "title": "How long will it take to receive my avatars?",
+    "desc": "It usually depends on the server load, but on average it takes around 45 minutes (based on current processing times) to generate your avatars."
+  },
+  {
+    "title": "What will you do with my photos?",
+    "desc": "Great question. We only use them to train the AI model, render your avatars and then delete both the input photos and the AI model from our servers and the GPU API's servers (where it's processed) within 24 hours."
+  }
+]
